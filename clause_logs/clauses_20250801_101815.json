@@ -1,0 +1,1259 @@
+{
+  "timestamp": "2025-08-01T10:18:15.592155",
+  "total_clauses": 52,
+  "processing_time_seconds": 0.01,
+  "pages_processed": 1,
+  "sections_found": 1,
+  "errors": [],
+  "warnings": [],
+  "clauses": [
+    {
+      "id": "clause_001",
+      "type": "general",
+      "text": "OPTIONAL COVERS 7.1 Pre-existing Diabetes / Hypertension Subject otherwise to the terms, definitions, exclusions, and conditions of the Policy and on payment of additional premium, the Company shall pay expenses for treatment of diabetes and/ or hypertension, if pre-existing, from the inception of the Policy. On completion of continuous thirty six months of insurance, the additional premium and sub limits shall not apply. Eligibility As per the Policy. Limit of Cover Sum Insured opted under the policy shall apply. Policy period The policy period for the Policy, and the cover should be identical, as mentioned in the schedule. Tax rebate The insured can avail tax benefits for the premium paid, under Section 80D of Income Tax Act 1961. Renewal The cover can be renewed annually till Exclusion 4.1 applies on diabetes and/or hypertension, with respect to the insured persons. 7.1.1 Condition Claim Amount Any amount payable shall be subject to",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "7",
+      "page_number": 1,
+      "char_start": 81713,
+      "char_end": 82677,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585051",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 949,
+        "word_count": 150,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590569"
+        }
+      }
+    },
+    {
+      "id": "clause_002",
+      "type": "general",
+      "text": "The sum insured applicable to Section 3.1,",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 82677,
+      "char_end": 82723,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585096",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 42,
+        "word_count": 7,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590583"
+        }
+      }
+    },
+    {
+      "id": "clause_003",
+      "type": "general",
+      "text": "Co-payment mentioned under Classification of Zone and Co-payment, Optional Copayment, and",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 82723,
+      "char_end": 82817,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585117",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 89,
+        "word_count": 11,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590587"
+        }
+      }
+    },
+    {
+      "id": "clause_004",
+      "type": "general",
+      "text": "Sub limits mentioned below. |First year|Up to a maximum of 25% of SI| |---|---| |Second year|Up to a maximum of 50% of SI| |Third year|Up to a maximum of 75% of SI| 7.2 Out-patient Treatment Subject otherwise to the terms, definitions, conditions and Exclusions 4.7, 4.8, 4.17, 4.16, 4.23, 4.12, 4.9, 4.10, 4.34 and 4.35, the Company shall pay up to the limit, as stated in the schedule with respect of",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 82817,
+      "char_end": 83229,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585152",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 402,
+        "word_count": 71,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590590"
+        }
+      }
+    },
+    {
+      "id": "clause_005",
+      "type": "general",
+      "text": "Out-patient consultations by a medical practitioner",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 83229,
+      "char_end": 83284,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585169",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 51,
+        "word_count": 6,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590592"
+        }
+      }
+    },
+    {
+      "id": "clause_006",
+      "type": "general",
+      "text": "Diagnostic tests prescribed by a medical practitioner",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 83284,
+      "char_end": 83342,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585180",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 53,
+        "word_count": 7,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590594"
+        }
+      }
+    },
+    {
+      "id": "clause_007",
+      "type": "general",
+      "text": "Medicines/drugs prescribed by a medical practitioner",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 83342,
+      "char_end": 83400,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585189",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 52,
+        "word_count": 6,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590596"
+        }
+      }
+    },
+    {
+      "id": "clause_008",
+      "type": "general",
+      "text": "Out patient dental treatment Eligibility The cover can be availed by all insured persons as a floater. Limit of Cover Limit of cover, available under Out-patient Treatment are INR 2,000/ 3,000/ 4,000/ 5,000/ 10,000/ 15,000/ 20,000/ 25,000, in addition to the sum insured opted. Policy Period The policy period for the Policy, and the cover should be identical, as mentioned in the schedule. Tax Rebate The insured person can avail tax benefits for the premium paid, under Section 80D of Income Tax Act 1961. Renewal The Outpatient Treatment cover can be renewed annually throughout the lifetime of the insured person. 7.2.1 Exclusions The Company shall not make any payment under the cover in respect of",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iv",
+      "page_number": 1,
+      "char_start": 83400,
+      "char_end": 84117,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585236",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 703,
+        "word_count": 115,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590598"
+        }
+      }
+    },
+    {
+      "id": "clause_009",
+      "type": "general",
+      "text": "Treatment other than Allopathy/ Modern medicine, AYUSH",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 84117,
+      "char_end": 84175,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585254",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 54,
+        "word_count": 7,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590600"
+        }
+      }
+    },
+    {
+      "id": "clause_010",
+      "type": "general",
+      "text": "- Cosmetic dental treatment to straighten lightens, reshape and repair teeth. - Cosmetic treatments include veneers, crowns, bridges, tooth-coloured fillings, implants and tooth whitening). 7.2.2 Condition Claim Amount",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 84175,
+      "char_end": 84403,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585275",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 218,
+        "word_count": 28,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590602"
+        }
+      }
+    },
+    {
+      "id": "clause_011",
+      "type": "general",
+      "text": "Any amount payable shall not affect the sum insured applicable to Section 3.1 and entitlement to No Claim Discount.",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 84403,
+      "char_end": 84522,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585291",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 115,
+        "word_count": 19,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590604"
+        }
+      }
+    },
+    {
+      "id": "clause_012",
+      "type": "general",
+      "text": "Any amount payable shall not be subject to co-payment. National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 Page 18 of 25 National Parivar Mediclaim Plus Policy UIN: NICHLIP25039V032425 Claims Procedure Documents supporting all out-patient treatments shall be submitted to the TPA/ Company twice during the policy period, within thirty days of completion of six month period. Documents The claim has to be supported by the following original documents",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 84522,
+      "char_end": 85031,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585328",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 492,
+        "word_count": 75,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590606"
+        }
+      }
+    },
+    {
+      "id": "clause_013",
+      "type": "general",
+      "text": "All bills, prescriptions from medical practitioner",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 85031,
+      "char_end": 85085,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585344",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 50,
+        "word_count": 6,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590608"
+        }
+      }
+    },
+    {
+      "id": "clause_014",
+      "type": "general",
+      "text": "Diagnostic test bills, copy of reports",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 85085,
+      "char_end": 85128,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585354",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 38,
+        "word_count": 6,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590610"
+        }
+      }
+    },
+    {
+      "id": "clause_015",
+      "type": "general",
+      "text": "Any other documents required by the Company Enhancement of Limit of Cover Limit of cover can be enhanced only at the time of renewal. 7.3 Critical Illness Subject otherwise to the terms, definitions, exclusions, and conditions of the Policy the Company shall pay the benefit amount, as stated in the schedule, provided that",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 85128,
+      "char_end": 85461,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585380",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 323,
+        "word_count": 53,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590612"
+        }
+      }
+    },
+    {
+      "id": "clause_016",
+      "type": "general",
+      "text": "the insured person is first diagnosed as suffering from a critical illness during the policy period as a first incidence, and",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 85461,
+      "char_end": 85590,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585399",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 125,
+        "word_count": 21,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590613"
+        }
+      }
+    },
+    {
+      "id": "clause_017",
+      "type": "general",
+      "text": "the insured person survives at least thirty days following such diagnosis",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 85590,
+      "char_end": 85668,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585411",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 73,
+        "word_count": 11,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590615"
+        }
+      }
+    },
+    {
+      "id": "clause_018",
+      "type": "general",
+      "text": "diagnosis of critical illness is supported by clinical, radiological, histological and laboratory evidence acceptable to the Company. Eligibility (entry age) The cover can be availed by persons between the age of eighteen years and sixty five years. Benefit Amount Benefit amount available under Critical Illness cover shall be limited to the 50% of the sum insured by the Policy. Benefit amount available per individual are INR 2,00,000/ 3,00,000/ 5,00,000/ 10,00,000/ 15,00,000/ 20,00,000/ 25,00,000, in addition to the sum insured opted. Policy Period The policy period for the Policy, and the cover should be identical, as mentioned in the schedule. Pre Policy checkup Pre Policy checkup reports (as per Section 2.8.iii) are required for individual opting for Critical illness cover between the age of eighteen years and sixty five years. Tax Rebate No tax benefit is allowed on the premium paid under Critical Illness cover (if opted) Renewal The Critical Illness cover can be renewed annually throughout the lifetime of the insured person. 7.3.1 Definition Critical illness means stroke resulting in permanent symptoms, cancer of specified severity, kidney failure requiring regular dialysis, major organ/ bone marrow transplant, multiple sclerosis with persisting symptoms an open chest CABG (Coronary Artery Bypass Graft), permanent paralysis of limbs and blindness.",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 85668,
+      "char_end": 87059,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585497",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 1374,
+        "word_count": 205,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590617"
+        }
+      }
+    },
+    {
+      "id": "clause_019",
+      "type": "general",
+      "text": "Stroke Resulting in Permanent Symptoms Any cerebrovascular incident producing permanent neurological sequelae. This includes infarction of brain tissue, thrombosis in an intracranial vessel, haemorrhage and embolisation from an extracranial source. Diagnosis has to be confirmed by a specialist medical practitioner and evidenced by typical clinical symptoms as well as typical findings in CT Scan or MRI of the brain. Evidence of permanent neurological deficit lasting for at least three months has to be produced. The following are not covered:",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "I",
+      "page_number": 1,
+      "char_start": 87059,
+      "char_end": 87610,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585549",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 546,
+        "word_count": 79,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590619"
+        }
+      }
+    },
+    {
+      "id": "clause_020",
+      "type": "general",
+      "text": "transient ischemic attacks (TIA)",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 87610,
+      "char_end": 87646,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585565",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 32,
+        "word_count": 4,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590621"
+        }
+      }
+    },
+    {
+      "id": "clause_021",
+      "type": "general",
+      "text": "traumatic injury of the brain",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 87646,
+      "char_end": 87680,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585575",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 29,
+        "word_count": 5,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590623"
+        }
+      }
+    },
+    {
+      "id": "clause_022",
+      "type": "general",
+      "text": "vascular disease affecting only the eye or optic nerve or vestibular functions.",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 87680,
+      "char_end": 87766,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585588",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 79,
+        "word_count": 12,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590625"
+        }
+      }
+    },
+    {
+      "id": "clause_023",
+      "type": "general",
+      "text": "Cancer of Specified Severity A malignant tumor characterised by the uncontrolled growth & spread of malignant cells with invasion & destruction of normal tissues. This Diagnosis must be supported by histological evidence of malignancy. The term cancer includes leukemia, lymphoma and sarcoma. The following are excluded:",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "II",
+      "page_number": 1,
+      "char_start": 87766,
+      "char_end": 88092,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585612",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 320,
+        "word_count": 46,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590627"
+        }
+      }
+    },
+    {
+      "id": "clause_024",
+      "type": "general",
+      "text": "All tumors which are histologically described as carcinoma in situ, benign, pre-malignant, borderline malignant, low malignant potential, neoplasm of unknown behavior, or non- invasive, including but not limited to: Carcinoma in situ of breasts, Cervical dysplasia CIN-1, CIN -2 & CIN-3.",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 88092,
+      "char_end": 88383,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585638",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 287,
+        "word_count": 41,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590629"
+        }
+      }
+    },
+    {
+      "id": "clause_025",
+      "type": "general",
+      "text": "Any non- melanoma skin carcinoma unless there is evidence of metastases to lymph nodes or beyond; National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 Page 19 of 25 National Parivar Mediclaim Plus Policy UIN: NICHLIP25039V032425",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 88383,
+      "char_end": 88666,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585662",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 269,
+        "word_count": 42,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590631"
+        }
+      }
+    },
+    {
+      "id": "clause_026",
+      "type": "general",
+      "text": "Malignant melanoma that has not caused invasion beyond the epidermis;",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 88666,
+      "char_end": 88741,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585676",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 69,
+        "word_count": 10,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590632"
+        }
+      }
+    },
+    {
+      "id": "clause_027",
+      "type": "general",
+      "text": "All tumors of the prostate unless histologically classified as having a Gleason score greater than 6 or having progressed to at least clinical TNM classification T2N0M0;",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iv",
+      "page_number": 1,
+      "char_start": 88741,
+      "char_end": 88916,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585693",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 169,
+        "word_count": 26,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590634"
+        }
+      }
+    },
+    {
+      "id": "clause_028",
+      "type": "general",
+      "text": "All Thyroid cancers histologically classified as T1N0M0 (TNM classification) or below;",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "v",
+      "page_number": 1,
+      "char_start": 88916,
+      "char_end": 89006,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585706",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 86,
+        "word_count": 11,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590636"
+        }
+      }
+    },
+    {
+      "id": "clause_029",
+      "type": "general",
+      "text": "Chronic lymphocytic leukaemia less than RAI stage 3",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "vi",
+      "page_number": 1,
+      "char_start": 89006,
+      "char_end": 89062,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585717",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 51,
+        "word_count": 8,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590638"
+        }
+      }
+    },
+    {
+      "id": "clause_030",
+      "type": "general",
+      "text": "Non- invasive Papillary cancer of bladder histologically described as TaN0M0 (TNM Classification)or of a lesser classification;",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "vii",
+      "page_number": 1,
+      "char_start": 89062,
+      "char_end": 89196,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585732",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 127,
+        "word_count": 16,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590640"
+        }
+      }
+    },
+    {
+      "id": "clause_031",
+      "type": "general",
+      "text": "All Gastro-intestinal Stromal Tumors histologically classified as T1N0M0 (TNM Classification) or below and with mitotic count of less than or equal to 5/50 HPFs; III Kidney Failure Requiring Regular Dialysis End stage renal disease presenting as chronic irreversible failure of both kidneys to function, as a result of which either regular renal dialysis (hemodialysis or peritoneal dialysis) is instituted or renal transplantation is carried out. Diagnosis has to be confirmed by a specialist medical practitioner. IV Major Organ/ Bone Marrow Transplant The actual undergoing of a transplant of:",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "viii",
+      "page_number": 1,
+      "char_start": 89196,
+      "char_end": 89802,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585772",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 596,
+        "word_count": 88,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590642"
+        }
+      }
+    },
+    {
+      "id": "clause_032",
+      "type": "general",
+      "text": "one of the following human organs: heart, lung, liver, kidney, pancreas, that resulted from irreversible end-stage failure of the relevant organ, or",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 89802,
+      "char_end": 89954,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585796",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 148,
+        "word_count": 22,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590644"
+        }
+      }
+    },
+    {
+      "id": "clause_033",
+      "type": "general",
+      "text": "human bone marrow using haematopoietic stem cells. The undergoing of a transplant has to be confirmed by a specialist medical practitioner. The following are not covered",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 89954,
+      "char_end": 90130,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585814",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 169,
+        "word_count": 26,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590646"
+        }
+      }
+    },
+    {
+      "id": "clause_034",
+      "type": "general",
+      "text": "other stem-cell transplants",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 90130,
+      "char_end": 90161,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585827",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 27,
+        "word_count": 3,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590647"
+        }
+      }
+    },
+    {
+      "id": "clause_035",
+      "type": "general",
+      "text": "where only islets of langerhans are transplanted V Multiple Sclerosis with Persisting Symptoms The unequivocal Diagnosis of Definite Multiple Sclerosis confirmed and evidenced by all of the following",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 90161,
+      "char_end": 90366,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585845",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 199,
+        "word_count": 28,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590649"
+        }
+      }
+    },
+    {
+      "id": "clause_036",
+      "type": "general",
+      "text": "Investigations including typical MRI findings, which unequivocally confirm the Diagnosis to be multiple sclerosis and",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 90366,
+      "char_end": 90487,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585860",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 117,
+        "word_count": 15,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590651"
+        }
+      }
+    },
+    {
+      "id": "clause_037",
+      "type": "general",
+      "text": "There must be current clinical impairment of motor or sensory function, which must have persisted for a continuous period of at least 6 months",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 90487,
+      "char_end": 90635,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585892",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 142,
+        "word_count": 24,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590653"
+        }
+      }
+    },
+    {
+      "id": "clause_038",
+      "type": "general",
+      "text": "Neurological damage due to SLE is excluded. VI Open Chest CABG The actual undergoing of open chest surgery for the correction of one or more coronary arteries, which is/are narrowed or blocked, by coronary artery bypass graft (CABG). The diagnosis must be supported by a coronary angiography and the realization of surgery has to be confirmed by a specialist medical practitioner. The following are not covered",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 90635,
+      "char_end": 91053,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585954",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 410,
+        "word_count": 66,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590655"
+        }
+      }
+    },
+    {
+      "id": "clause_039",
+      "type": "general",
+      "text": "angioplasty and/or any other intra-arterial procedures",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 91053,
+      "char_end": 91111,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.585993",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 54,
+        "word_count": 6,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590657"
+        }
+      }
+    },
+    {
+      "id": "clause_040",
+      "type": "general",
+      "text": "any key-hole or laser surgery. VII Permanent Paralysis of Limbs Total and irreversible loss of use of two or more limbs as a result of injury or disease of the brain or spinal cord. A specialist medical practitioner must be of the opinion that the paralysis will be permanent with no hope of recovery and must be present for more than three months. VIII Blindness The total and permanent loss of all sight in both eyes. 7.3.2 Exclusions The Company shall not be liable to make any payment by the Policy if: any critical illness and/or its symptoms (and/or the treatment) which were present at any time before inception of the first Policy, or which manifest within a period of ninety days from inception of the first Policy, whether or not the insured person had knowledge that the symptoms or treatment were related to such critical illness. In the event of break in the Policy, the terms of this exclusion shall apply as new from recommencement of cover 7.3.3 Condition Claim Amount",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 91111,
+      "char_end": 92108,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.586077",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 984,
+        "word_count": 172,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590659"
+        }
+      }
+    },
+    {
+      "id": "clause_041",
+      "type": "general",
+      "text": "Any amount payable under the optional covers will not affect the sum insured applicable to Section 3.1 and entitlement to No Claim Discount (Section 3.1).",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 92108,
+      "char_end": 92266,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.586108",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 154,
+        "word_count": 25,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590661"
+        }
+      }
+    },
+    {
+      "id": "clause_042",
+      "type": "general",
+      "text": "Any amount payable shall not be subject to co-payment. Notification of Claim In the event of a claim, the insured person/insured person’s representative shall intimate the Company in writing, providing all relevant information within fifteen days of diagnosis of the illness. National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 Page 20 of 25 National Parivar Mediclaim Plus Policy UIN: NICHLIP25039V032425 Claims Procedure Documents as mentioned above, supporting the diagnosis shall be submitted to the Company within sixty days from the date of diagnosis of the critical illness. Documents The claim has to be supported by the following original documents",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 92266,
+      "char_end": 92982,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.586172",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 699,
+        "word_count": 106,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590663"
+        }
+      }
+    },
+    {
+      "id": "clause_043",
+      "type": "general",
+      "text": "Doctor’s certificate confirming diagnosis of the critical illness along with date of diagnosis.",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 92982,
+      "char_end": 93081,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.586200",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 95,
+        "word_count": 13,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590665"
+        }
+      }
+    },
+    {
+      "id": "clause_044",
+      "type": "general",
+      "text": "Pathological/other diagnostic test reports confirming the diagnosis of the critical illness.",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 93081,
+      "char_end": 93178,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.586214",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 92,
+        "word_count": 11,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590667"
+        }
+      }
+    },
+    {
+      "id": "clause_045",
+      "type": "general",
+      "text": "Any other documents required by the Company Cessation of Cover 1 upon payment of the benefit amount on the occurrence of a critical illness the cover shall cease and no further claim shall be paid for any other critical illness during the policy year. 2 On renewal, no claim shall be paid for a critical illness for which a claim has already been made Enhancement of Benefit Amount",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "iii",
+      "page_number": 1,
+      "char_start": 93178,
+      "char_end": 93569,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.586245",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 381,
+        "word_count": 68,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590669"
+        }
+      }
+    },
+    {
+      "id": "clause_046",
+      "type": "general",
+      "text": "Benefit amount can be enhanced only at the time of renewal.",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "i",
+      "page_number": 1,
+      "char_start": 93569,
+      "char_end": 93632,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.586261",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 59,
+        "word_count": 11,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590671"
+        }
+      }
+    },
+    {
+      "id": "clause_047",
+      "type": "general",
+      "text": "Benefit amount can be enhanced to the next slab subject to discretion of the Company. Insurance is the subject matter of solicitation Please preserve the Policy for all future reference . National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 Page 21 of 25 National Parivar Mediclaim Plus Policy UIN: NICHLIP25039V032425 |Table of Benefits:|Col2|Col3|Col4| |---|---|---|---| |Features|Plans|Plans|Plans| ||PLAN A|PLAN B|PLAN C| |Sum insured (SI) (as Floater)|INR 6/ 7/ 8/ 9 /10 Lac|INR 15/ 20 /25 Lac|INR 30/ 40/ 50 Lac| |Treatment|Allopathy, AYUSH <br><br><br>|Allopathy, AYUSH <br><br><br>|Allopathy, AYUSH <br><br><br>| |In built Covers (subject to the SI)|||| |In patient Treatment (as Floater)|Up to SI|Up to SI|Up to SI| |Pre Hospitalisation|30 days|30 days|30 days| |Post Hospitalisation|60 days|60 days|60 days| |Pre-existing Disease (Only PEDs declared in the Proposal<br>Form and accepted for coverage by the Company shall be<br>covered)|Covered after 36 months of<br>continuous coverage|Covered after 36 months<br>of continuous coverage|Covered after 36 months<br>of continuous coverage| |* Room/ ICU Charges (per day per insured person)|Room - Up to 1% of SI or actual,<br>whichever is lower<br>ICU - Up to 2% of SI or actual,<br>whichever is lower|Up to SI|Up to SI| | Limit for Cataract Surgery (For each eye per insured<br>person)|Up to 15% of SI or INR 60,000<br>whichever is lower|Up to SI|Up to SI| |Domiciliary Hospitalisation (as Floater)|Up to INR 1,00,000|Up to INR 2,00,000|Up to INR 2,00,000| |Day Care Procedures (as Floater)|Up to SI|Up to SI|Up to SI| |AYUSH Treatment (as Floater)|Up to SI|Up to SI|Up to SI| |Organ Donor’s Medical Expenses (as Floater)|Up to SI|Up to SI|Up to SI| |Hospital Cash (per insured person, per day)|INR 500, max. of 5 days|INR 1,000, max. of 5<br>days|INR 2,000, max. of 5<br>days| |Ambulance (per insured person, in a policy year)|Up to INR 2,500|Up to INR 4,000|Up to INR 5,000| |Air Ambulance (per insured person, in a policy year)|Not covered|Up to 5% of SI|Up to 5% of SI| |Medical Emergency Reunion (per insured person, in a policy<br>year)|Not covered|No sublimit|No sublimit| |Doctor’s Home Visit and Nursing Care during Post<br>Hospitalisation (per insured person, in a policy year)|Not covered|INR 1,000 per day, max.<br>of 10 days|INR 2,000 per day, max.<br>of 10 days| |Anti Rabies Vaccination (per insured person, in a policy year)|Up to INR 5,000|Up to INR 5,000|Up to INR 5,000| |Maternity (including Baby from Birth Cover) (per insured<br>person, in a policy year, waiting period of 2 years applies)|Up to INR 30,000 for normal<br>delivery and INR 50,000 for<br>caesarean section|Up to SI|Up to SI| |Vaccination for New Born Baby|As part of Maternity|As part of Maternity|As part of Maternity| |Infertility (per insured person, in a policy year, waiting<br>period of 2 years applies)|Up to INR 50,000|Up to INR 1,00,000|Up to INR 1,00,000| |Vaccination for Children, for male child up to 12 years and<br>female child up to 14 years (per insured person, in a policy<br>year)|Up to INR 1,000|Up to SI|Up to SI| |Modern Treatment (12 nos)|Up to 25% of SI for each treatment|Up to 25% of SI for each<br>treatment|Up to 25% of SI for each<br>treatment| |Treatment due to participation in hazardous or adventure<br>sports (non-professionals)|Up to 25% of SI|Up to 25% of SI|Up to 25% of SI| |Morbid Obesity|Covered after waiting period of 3<br>years|Covered after waiting<br>period of 3 years|Covered after waiting<br>period of 3 years| |Refractive Error (min 7.5D)|Covered after waiting period of 2<br>years<br>|Covered after waiting<br>period of 2 years<br>|Covered after waiting<br>period of 2 years<br>| |Other benefits|||| |Reinstatement of sum insured due to road traffic accident|Yes<br>|Yes<br>|Yes<br>| |Good Health Incentives|||| |No Claim Discount|5% discount on base premium,|5% discount on base premium,|5% discount on base premium,| |Health Check Up (as Floater)|Every 2 yrs., up to INR 5,000<br>|Every 2 yrs., up to INR<br>7,500<br>|Every 2 yrs., up to INR<br>10,000<br>| |Optional covers|||| |Pre-existing Diabetes/Hypertension (as Floater)|First year|Up to a maximum of 25% of SI|Up to a maximum of 25% of SI| |Pre-existing Diabetes/Hypertension (as Floater)|Second year|Up to a maximum of 50% of SI|Up to a maximum of 50% of SI| |Pre-existing Diabetes/Hypertension (as Floater)|Third year|Up to a maximum of 75% of SI|Up to a maximum of 75% of SI| |Out-patient Treatment (as Floater in a policy year)|Limit of cover per family - INR 2,000/ 3,000/ 4,000/ 5,000/ 10,000/ 15,000/ 20,000/ 25,000<br>in addition to the SI|Limit of cover per family - INR 2,000/ 3,000/ 4,000/ 5,000/ 10,000/ 15,000/ 20,000/ 25,000<br>in addition to the SI|Limit of cover per family - INR 2,000/ 3,000/ 4,000/ 5,000/ 10,000/ 15,000/ 20,000/ 25,000<br>in addition to the SI| |*Critical Illness (per insured person in a policy year)|Benefit amount - INR 2,00,000/ 3,00,000/ 5,00,000/ 10,00,000/ 15,00,000/ 20,00,000/<br>25,00,000 in addition to the SI|Benefit amount - INR 2,00,000/ 3,00,000/ 5,00,000/ 10,00,000/ 15,00,000/ 20,00,000/<br>25,00,000 in addition to the SI|Benefit amount - INR 2,00,000/ 3,00,000/ 5,00,000/ 10,00,000/ 15,00,000/ 20,00,000/<br>25,00,000 in addition to the SI| |Discounts|Discounts|Discounts|Discounts| |Online Discount|10% discount in premium (for new and Renewal, ONLY where no intermediary is involved)|10% discount in premium (for new and Renewal, ONLY where no intermediary is involved)|10% discount in premium (for new and Renewal, ONLY where no intermediary is involved)| |Co-payment discount (optional)|•20% Co-payment, with a 25% discount in total premium.<br>•10% Co-payment, with a 12.5% discount in total premium.|•20% Co-payment, with a 25% discount in total premium.<br>•10% Co-payment, with a 12.5% discount in total premium.|•20% Co-payment, with a 25% discount in total premium.<br>•10% Co-payment, with a 12.5% discount in total premium.| |Long Term Discount|Discount of 4% for 2 year policy and Discount of 7.5% for 3 year policy|Discount of 4% for 2 year policy and Discount of 7.5% for 3 year policy|Discount of 4% for 2 year policy and Discount of 7.5% for 3 year policy| |No Maternity/ Infertility Discount|Discount of 3%, above 45 years of age|Discount of 3%, above 45 years of age|Discount of 3%, above 45 years of age| |_Add-ons (cover available on payment of additional premium)_|_Add-ons (cover available on payment of additional premium)_|_Add-ons (cover available on payment of additional premium)_|_Add-ons (cover available on payment of additional premium)_| |National Home Care Treatment Add-On|INR 10,000/ 15,000/ 20,000/ 25,000/ 30,000/ 35,000/ 40,000/ 45,000/ 50,000, subject to 10%<br>of Basic SI under base Policy.|INR 10,000/ 15,000/ 20,000/ 25,000/ 30,000/ 35,000/ 40,000/ 45,000/ 50,000, subject to 10%<br>of Basic SI under base Policy.|INR 10,000/ 15,000/ 20,000/ 25,000/ 30,000/ 35,000/ 40,000/ 45,000/ 50,000, subject to 10%<br>of Basic SI under base Policy.| |National Non-Medical Expenses Add-on (available to SI 5<br>lacs & above)|Up to 10% of Basic Sum Insured (excluding Cumulative Bonus, if any) of base Policy and<br>shall be part of the base Policy Basic Sum Insured (excluding Cumulative Bonus, if any).|Up to 10% of Basic Sum Insured (excluding Cumulative Bonus, if any) of base Policy and<br>shall be part of the base Policy Basic Sum Insured (excluding Cumulative Bonus, if any).|Up to 10% of Basic Sum Insured (excluding Cumulative Bonus, if any) of base Policy and<br>shall be part of the base Policy Basic Sum Insured (excluding Cumulative Bonus, if any).| * The limit shall not apply if the treatment is undergone for a listed procedure in a Preferred Provider Network (PPN) as a package. The limit shall not apply if the treatment is undergone for a listed procedure in a Preferred Provider Network (PPN) as a package * Critical Illness benefit amount should not be more than the sum insured opted under the Policy National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 Page 22 of 25 National Parivar Mediclaim Plus Policy UIN: NICHLIP25039V032425 |Annexure I|Col2|Col3|Col4|Col5| |---|---|---|---|---| |Vaccinations for Children|Vaccinations for Children|Vaccinations for Children|Vaccinations for Children|Vaccinations for Children| ||Time interval|Type of vaccination|Frequency<br>|| ||Vaccination for new born|Vaccination for new born|Vaccination for new born|Vaccination for new born| ||0-3 months|BCG (From birth to 2 weeks)|1|1| ||0-3 months|OPV (0‚6‚10 weeks) OR OPV + IPV1 (6,10<br>weeks)|3 OR 4|3 OR 4| ||0-3 months|DPT (6 & 10 week)|2|2| ||0-3 months|Hepatitis-B (0 & 6 week)|2|2| ||0-3 months|Hib (6 & 10 week)|2|2| ||Vaccination for first year|Vaccination for first year|Vaccination for first year|Vaccination for first year| ||3-6 months|OPV (14 week) OR OPV + IPV2|1 OR 2|1 OR 2| ||3-6 months|DPT (14 week)|1|1| ||3-6 months|Hepatitis-B (14 week)|1|1| ||3-6 months|Hib (14 week)|1|1| ||9 months|Measles (+9 months)|1|1| ||12 months|Chicken Pox (12 months)|1|1| ||Vaccinations for age 1 to 12 years|Vaccinations for age 1 to 12 years|Vaccinations for age 1 to 12 years|Vaccinations for age 1 to 12 years| ||1-2 years|OPV (15 &18 months) OR OPV + IPV3|1 OR 2|1 OR 2| ||1-2 years|DPT (15-18 months)|1|1| ||1-2 years|Hib (15-18 months)|1|1| ||1-2 years|MMR (15- 18 months)|1|1| ||1-2 years|Meningococcal vaccine (24 months)|1|1| ||2-3 years|Typhoid (+2 years)|1|1| ||10-12 years|TT|1|1| ||14 years (girl child only)|HPV|1|1| National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 Page 23 of 25 National Parivar Mediclaim Plus Policy UIN: NICHLIP25039V032425 13 SANITARY PAD 29 DOCUMENTATION CHARGES / ADMINISTRATIVE EXPENSES 19 SLINGS 35 INCIDENTAL EXPENSES / MISC. CHARGES (NOT EXPLAINED) 22 Television Charges List III - Items that are to be subsumed into Procedure Charges 46 KNEE IMMOBILIZER/SHOULDER IMMOBILIZER List IV - Items that are to be subsumed into costs of treatment 49 AMBULANCE COLLAR 2 HOSPITALISATION FOR EVALUATION/ DIAGNOSTIC PURPOSE 51 ABDOMINAL BINDER 4 BLOOD RESERVATION CHARGES AND ANTE NATAL BOOKING 56 GLOVES 9 NUTRITION PLANNING CHARGES - DIETICIAN CHARGES- DIET |Col1|Annexure II| |---|---| |14|BED PAN| |15|FACE MASK| |16|FLEXI MASK| |17|HAND HOLDER| |18|SPUTUM CUP| |19|DISINFECTANT LOTIONS| |20|LUXURY TAX| |21|HVAC| |22|HOUSE KEEPING CHARGES| |23|AIR CONDITIONER CHARGES| |24|IM IV INJECTION CHARGES| |25|CLEAN SHEET| |26|BLANKET/WARMER BLANKET| |27|ADMISSION KIT| |28|DIABETIC CHART CHARGES| |29|DOCUMENTATION CHARGES / ADMINISTRATIVE EXPENSES| |30|DISCHARGE PROCEDURE CHARGES| |31|DAILY CHART CHARGES| |32|ENTRANCE PASS / VISITORS PASS CHARGES| |33|EXPENSES RELATED TO PRESCRIPTION ON DISCHARGE| |34|FILE OPENING CHARGES| |35|INCIDENTAL EXPENSES / MISC. CHARGES (NOT EXPLAINED)| |36|PATIENT IDENTIFICATION BAND / NAME TAG| |37|PULSEOXYMETER CHARGES| |List III - Items that are to be subsumed into Procedure Charges|List III - Items that are to be subsumed into Procedure Charges| |Sl|Item| |1|HAIR REMOVAL CREAM| |2|DISPOSABLES RAZORS CHARGES (for site preparations)| |3|EYE PAD| |4|EYE SHEILD| |5|CAMERA COVER| |6|DVD, CD CHARGES| |7|GAUSE SOFT| |8|GAUZE| |9|WARD AND THEATRE BOOKING CHARGES| |10|ARTHROSCOPY AND ENDOSCOPY INSTRUMENTS| |11|MICROSCOPE COVER| |12|SURGICAL BLADES, HARMONICSCALPEL,SHAVER| |13|SURGICAL DRILL| |14|EYE KIT| |15|EYE DRAPE| |16|X-RAY FILM| |17|BOYLES APPARATUS CHARGES| |18|COTTON| |19|COTTON BANDAGE| |20|SURGICAL TAPE| |21|APRON| |22|TORNIQUET| |23|ORTHOBUNDLE, GYNAEC BUNDLE| |List IV - Items that are to be subsumed into costs of treatment|List IV - Items that are to be subsumed into costs of treatment| |Sl|Item| |1|ADMISSION/REGISTRATION CHARGES| |2|HOSPITALISATION FOR EVALUATION/ DIAGNOSTIC PURPOSE| |3|URINE CONTAINER| |4|BLOOD RESERVATION CHARGES AND ANTE NATAL BOOKING<br>CHARGES| |5|BIPAP MACHINE| |6|CPAP/ CAPD EQUIPMENTS| |7|INFUSION PUMP- COST| |8|HYDROGEN PEROXIDE\\SPIRIT\\ DISINFECTANTS ETC| |9|NUTRITION PLANNING CHARGES - DIETICIAN CHARGES- DIET<br>CHARGES| |10|HIV KIT| |11|ANTISEPTIC MOUTHWASH| |12|LOZENGES| |13|MOUTH PAINT| |14|VACCINATION CHARGES| |15|ALCOHOL SWABES| |16|SCRUB SOLUTION~~/S~~TERILLIUM| |17|Glucometer & Strips| |18|URINE BAG| |List I - List of which coverage is not available in the policy|Col2| |---|---| |Sl|Item| |1|BABY FOOD| |2|BABY UTILITIES CHARGES| |3|BEAUTY SERVICES| |4|BELTS/ BRACES| |5|BUDS| |6|COLD PACK/HOT PACK| |7|CARRY BAGS| |8|EMAIL / INTERNET CHARGES| |9|FOOD CHARGES (OTHER THAN PATIENT's DIET PROVIDED BY<br>HOSPITAL)| |10|LEGGINGS| |11|LAUNDRY CHARGES| |12|MINERAL WATER| |13|SANITARY PAD| |14|TELEPHONE CHARGES| |15|GUEST SERVICES| |16|CREPE BANDAGE| |17|DIAPER OF ANY TYPE| |18|EYELET COLLAR| |19|SLINGS| |20|BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES| |21|SERVICE CHARGES WHERE NURSING CHARGE ALSO CHARGED| |22|Television Charges| |23|SURCHARGES| |24|ATTENDANT CHARGES| |25|EXTRA DIET OF PATIENT (OTHER THAN THAT WHICH FORMS<br>PART OF BED CHARGE)| |26|BIRTH CERTIFICATE| |27|CERTIFICATE CHARGES| |28<br>|COURIER CHARGES<br>| |29|CONVEYANCE CHARGES| |30|MEDICAL CERTIFICATE| |31|MEDICAL RECORDS| |32<br>|PHOTOCOPIES CHARGES<br>| |33|MORTUARY CHARGES| |34|WALKING AIDS CHARGES| |35|OXYGEN CYLINDER (FOR USAGE OUTSIDE THE HOSPITAL)| |36<br>|SPACER<br>| |37|SPIROMETRE| |38|NEBULIZER KIT| |39|STEAM INHALER| |40<br>|ARMSLING<br>| |41|THERMOMETER| |42|CERVICAL COLLAR| |43|SPLINT| |44<br>|DIABETIC FOOT WEAR<br>| |45|KNEE BRACES (LONG/ SHORT/ HINGED)| |46|KNEE IMMOBILIZER/SHOULDER IMMOBILIZER| |47|LUMBO SACRAL BELT| |48<br>|NIMBUS BED OR WATER OR AIR BED CHARGES<br>| |49|AMBULANCE COLLAR| |50|AMBULANCE EQUIPMENT| |51|ABDOMINAL BINDER| |52|PRIVATE NURSES CHARGES- SPECIAL NURSING CHARGES| |53|SUGAR FREE Tablets| |54|CREAMS POWDERS LOTIONS (Toiletries are not payable, only prescribed<br>medical pharmaceuticals payable)| |55|ECG ELECTRODES| |56|GLOVES| |57|NEBULISATION KIT| |58|ANY KIT WITH NO DETAILS MENTIONED [DELIVERY KIT,<br>ORTHOKIT, RECOVERY KIT, ETC]| |59|KIDNEY TRAY| |60<br>|MASK<br>| |61|OUNCE GLASS| |62|OXYGEN MASK| |63|PELVIC TRACTION BELT| |64<br>|PAN CAN<br>| |65<br>|TROLLY COVER<br>| |66|UROMETER, URINE JUG| |67|VASOFIX SAFETY| |List II - Items that are to be subsumed into Room Charges|List II - Items that are to be subsumed into Room Charges| |Sl|Item| |1|BABY CHARGES (UNLESS SPECIFIED/INDICATED)| |2|HAND WASH| |3|SHOE COVER| |4|CAPS| |5|CRADLE CHARGES| |6|COMB| |7|EAU-DE-COLOGNE / ROOM FRESHNERS| |8|FOOT COVER| |9|GOWN| |10|SLIPPERS| |11|TISSUE PAPER| |12|TOOTH PASTE| |13|TOOTH BRUSH| National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 Page 24 of 25 National Parivar Mediclaim Plus Policy UIN: NICHLIP25039V032425 Annexure III The contact details of the Insurance Ombudsman offices are as below: |Col1|Tel.: 0141- 2740363<br>Email: bimalokpal.jaipur@cioins.co.in| |---|---| |Kerala, UT of (a)<br>Lakshadweep, (b) Mahe - a<br>part of UT of Pondicherry|Office of the Insurance Ombudsman,<br>Kochi<br>10th Floor, Jeevan Prakash,LIC Building,<br>Opp to Maharaja's College<br>Ground,M.G.Road,<br>Kochi - 682 011.<br>Tel.: 0484 - 2358759<br>Email:<br>bimalokpal.ernakulam@cioins.co.in| |West Bengal, UT of<br>Andaman and Nicobar<br>Islands, Sikkim|Office of the Insurance Ombudsman,<br>Kolkata<br>Hindustan Bldg. Annexe, 7th Floor,<br>4, C.R. Avenue,<br>KOLKATA - 700 072.<br>Tel.: 033 - 22124339 / 22124341<br>Email: bimalokpal.kolkata@cioins.co.in| |Districts of Uttar Pradesh :<br>Laitpur, Jhansi, Mahoba,<br>Hamirpur, Banda,<br>Chitrakoot, Allahabad,<br>Mirzapur, Sonbhabdra,<br>Fatehpur, Pratapgarh,<br>Jaunpur,Varanasi, Gazipur,<br>Jalaun, Kanpur, Lucknow,<br>Unnao, Sitapur, Lakhimpur,<br>Bahraich, Barabanki,<br>Raebareli, Sravasti, Gonda,<br>Faizabad, Amethi,<br>Kaushambi, Balrampur,<br>Basti, Ambedkarnagar,<br>Sultanpur, Maharajgang,<br>Santkabirnagar, Azamgarh,<br>Kushinagar, Gorkhpur,<br>Deoria, Mau, Ghazipur,<br>Chandauli, Ballia,<br>Sidharathnagar.|Office of the Insurance Ombudsman,<br>Lucknow<br>6th Floor, Jeevan Bhawan, Phase-II,<br>Nawal Kishore Road, Hazratganj,<br>Lucknow - 226 001.<br>Tel.: 0522 - 4002082 / 3500613<br>Email: bimalokpal.lucknow@cioins.co.in| |Mumbai Metropolitan<br>Region excluding wards in<br>Mumbai - i.e M/E, M/W, N,<br>S and T covered under Office<br>of Insurance Ombudsman<br>Thane and areas of Navi<br>Mumbai.|Office of the Insurance Ombudsman,<br>Mumbai<br>3rd Floor, Jeevan Seva Annexe,<br>S. V. Road, Santacruz (W),<br>Mumbai - 400 054.<br>Tel.: 022 - 69038800/27/29/31/32/33<br>Email: bimalokpal.mumbai@cioins.co.in| |State of Uttaranchal and the<br>following Districts of Uttar<br>Pradesh:<br>Agra, Aligarh, Bagpat,<br>Bareilly, Bijnor, Budaun,<br>Bulandshehar, Etah, Kanooj,<br>Mainpuri, Mathura, Meerut,<br>Moradabad, Muzaffarnagar,<br>Oraiyya, Pilibhit, Etawah,<br>Farrukhabad, Firozbad,<br>Gautambodhanagar,<br>Ghaziabad, Hardoi,<br>Shahjahanpur, Hapur,<br>Shamli, Rampur, Kashganj,<br>Sambhal, Amroha, Hathras,<br>Kanshiramnagar, Saharanpur|Office of the Insurance Ombudsman,<br>Noida<br>Bhagwan Sahai Palace<br>4th Floor, Main Road, Naya Bans, Sector<br>15,<br>Distt: Gautam Buddh Nagar, U.P-201301.<br>Tel.: 0120-2514252 / 2514253<br>Email: bimalokpal.noida@cioins.co.in| |Bihar,<br>Jharkhand.|Office of the Insurance Ombudsman,<br>Patna<br>2nd Floor, Lalit Bhawan, Bailey Road,<br>Patna 800 001.<br>Tel.: 0612-2547068<br>Email: bimalokpal.patna@cioins.co.in| |State of Goa and State of<br>Maharashtra excluding areas<br>of Navi Mumbai, Thane<br>district,Palghar District,<br>Raigad district & Mumbai<br>Metropolitan Region|Office of the Insurance Ombudsman, Pune<br>Jeevan Darshan Bldg., 3rd Floor,<br>C.T.S. No.s. 195 to 198, N.C. Kelkar<br>Road,<br>Narayan Peth, Pune - 411 030.<br>Tel.: 020-24471175<br>Email: bimalokpal.pune@cioins.co.in| |Areas of Jurisdiction|Office of the Insurance Ombudsman| |---|---| |Gujarat, UT of Dadra and<br>Nagar Haveli, Daman and<br>Diu|Office of the Insurance Ombudsman,<br>Ahmedabad<br>Jeevan Prakash Building, 6th floor,<br>Tilak Marg, Relief Road,<br>Ahmedabad - 380 001.<br>Tel.: 079 - 25501201/02<br>Email:<br>bimalokpal.ahmedabad@cioins.co.in| |Karnataka|Office of the Insurance Ombudsman,<br>Bengaluru<br>Jeevan Soudha Building,PID No. 57-27-<br>N-19<br>Ground Floor, 19/19, 24th Main Road,<br>JP Nagar, Ist Phase, Bengaluru - 560 078.<br>Tel.: 080 - 26652048 / 26652049<br>Email: bimalokpal.bengaluru@cioins.co.in| |Madhya Pradesh and<br>Chhattisgarh|Office of the Insurance Ombudsman,<br>Bhopal<br>1st floor,\"Jeevan Shikha\", 60-B,<br>Hoshangabad Road, Opp. Gayatri<br>Mandir,Arera Hills<br>Bhopal - 462 011.<br>Tel.: 0755 - 2769201 / 2769202/ 2769203<br>Email: bimalokpal.bhopal@cioins.co.in| |Orissa|Office of the Insurance Ombudsman,<br>Bhubaneswar<br>62, Forest park,<br>Bhubneshwar - 751 009.<br>Tel.: 0674 - 2596461 /2596455<br>Email:<br>bimalokpal.bhubaneswar@cioins.co.in| |Punjab, Haryana (excluding<br>Gurugram, Faridabad,<br>Sonepat and Bahadurgarh),<br>Himachal Pradesh, Union<br>Territories of Jammu &<br>Kashmir,Ladakh &<br>Chandigarh.|Office of the Insurance Ombudsman,<br>Chandigarh<br>Jeevan Deep Building SCO 20-27,<br>Ground Floor Sector- 17 A,<br>Chandigarh - 160 017.<br>Tel.: 0172-2706468<br>Email:<br>bimalokpal.chandigarh@cioins.co.in| |Tamil Nadu, UT-<br>Pondicherry Town and<br>Karaikal (which are part of<br>UT of Pondicherry)|Office of the Insurance Ombudsman,<br>Chennai<br>Fatima Akhtar Court, 4th Floor, 453,<br>Anna Salai, Teynampet,<br>CHENNAI - 600 018.<br>Tel.: 044 - 24333668 / 24333678<br>Email: bimalokpal.chennai@cioins.co.in| |Delhi & following Districts<br>of Haryana - Gurugram,<br>Faridabad, Sonepat &<br>Bahadurgarh.|Office of the Insurance Ombudsman,<br>Delhi<br>2/2 A, Universal Insurance Building,<br>Asaf Ali Road,<br>New Delhi - 110 002.<br>Tel.: 011 - 46013992/23213504/23232481<br>Email: bimalokpal.delhi@cioins.co.in| |Assam, Meghalaya,<br>Manipur, Mizoram,<br>Arunachal Pradesh, Nagaland<br>and Tripura|Office of the Insurance Ombudsman,<br>Guwahati<br>Jeevan Nivesh, 5th Floor,<br>Near Pan Bazar, S.S. Road,<br>Guwahati - 781001(ASSAM).<br>Tel.: 0361 - 2632204 / 2602205 / 2631307<br>Email: bimalokpal.guwahati@cioins.co.in| |Andhra Pradesh, Telangana<br>and UT of Yanam - a part of<br>the UT of Pondicherry|Office of the Insurance Ombudsman,<br>Hyderabad<br>6-2-46, 1st floor, \"Moin Court\", Lane<br>Opp.Hyundai Showroom, A. C. Guards,<br>Lakdi-Ka-Pool, Hyderabad - 500 004.<br>Tel.: 040 - 23312122 / 23376991 /<br>23376599 / 23328709 / 23325325<br>Email:<br>bimalokpal.hyderabad@cioins.co.in| |Rajasthan|Office of the Insurance Ombudsman,<br>Jaipur<br>Jeevan Nidhi - II Bldg., Gr. Floor,<br>Bhawani Singh Marg, Jaipur - 302 005.| National Insurance Co. Ltd. Premises No. 18-0374, Plot no. CBD-81, New Town, Kolkata - 700156 National Parivar Mediclaim Plus Policy Page | 25 UIN: NICHLIP25039V032425",
+      "section_heading": "REDRESSAL OF GRIEVANCE",
+      "sub_section": "ii",
+      "page_number": 1,
+      "char_start": 93632,
+      "char_end": 114687,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.587629",
+      "metadata": {
+        "confidence_score": 0.5,
+        "char_length": 20939,
+        "word_count": 2571,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590673"
+        }
+      }
+    },
+    {
+      "id": "clause_048",
+      "type": "exclusion",
+      "text": "PREAMBLE",
+      "section_heading": "EXCLUSIONS",
+      "sub_section": "1",
+      "page_number": 1,
+      "char_start": 620,
+      "char_end": 631,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.589817",
+      "metadata": {
+        "confidence_score": 0.0,
+        "char_length": 8,
+        "word_count": 1,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590675"
+        }
+      }
+    },
+    {
+      "id": "clause_049",
+      "type": "exclusion",
+      "text": "DEFINITIONS",
+      "section_heading": "EXCLUSIONS",
+      "sub_section": "2",
+      "page_number": 1,
+      "char_start": 1675,
+      "char_end": 1688,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.589836",
+      "metadata": {
+        "confidence_score": 0.0,
+        "char_length": 11,
+        "word_count": 1,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590676"
+        }
+      }
+    },
+    {
+      "id": "clause_050",
+      "type": "exclusion",
+      "text": "BENEFITS COVERED UNDER THE POLICY",
+      "section_heading": "EXCLUSIONS",
+      "sub_section": "3",
+      "page_number": 1,
+      "char_start": 19477,
+      "char_end": 19513,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.589855",
+      "metadata": {
+        "confidence_score": 0.0,
+        "char_length": 33,
+        "word_count": 5,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590679"
+        }
+      }
+    },
+    {
+      "id": "clause_051",
+      "type": "exclusion",
+      "text": "EXCLUSIONS",
+      "section_heading": "EXCLUSIONS",
+      "sub_section": "4",
+      "page_number": 1,
+      "char_start": 40116,
+      "char_end": 40129,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.589867",
+      "metadata": {
+        "confidence_score": 0.0,
+        "char_length": 10,
+        "word_count": 1,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590680"
+        }
+      }
+    },
+    {
+      "id": "clause_052",
+      "type": "exclusion",
+      "text": "CONDITIONS",
+      "section_heading": "EXCLUSIONS",
+      "sub_section": "5",
+      "page_number": 1,
+      "char_start": 53336,
+      "char_end": 53349,
+      "source_type": "native",
+      "created_at": "2025-08-01T10:18:15.589875",
+      "metadata": {
+        "confidence_score": 0.0,
+        "char_length": 10,
+        "word_count": 1,
+        "strategy_used": "PatternBasedStrategy",
+        "segmentation_metadata": {
+          "strategy_used": "PatternBasedStrategy",
+          "attempt_number": 1,
+          "total_strategies_available": 3,
+          "timestamp": "2025-08-01T10:18:15.590682"
+        }
+      }
+    }
+  ]
+}
