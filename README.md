@@ -2,46 +2,65 @@
 
 [![Python](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.116.1+-green.svg)](https://fastapi.tiangolo.com/)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-A sophisticated Retrieval-Augmented Generation (RAG) system that intelligently processes documents and answers questions using state-of-the-art LLM technology. Built for the Bajaj HackRX hackathon, this system combines advanced document processing, vector embeddings, and AI-powered query answering.
+A compact Retrieval-Augmented Generation (RAG) platform that processes PDFs, builds semantic vector indexes, and answers user queries using LLMs. Built for the Bajaj HackRX hackathon.
 
-## 🚀 Features
+## Quick Overview
+- Processes PDF documents and extracts meaningful text
+- Converts text chunks to embeddings and indexes with FAISS
+- Answers queries using context retrieved from the index and an LLM (Gemini)
+- Production features: bearer-token auth, caching, health endpoints, and OpenAPI docs
 
-### Core Capabilities
-- **🔍 Intelligent Document Processing**: Supports PDF documents with advanced text extraction and preprocessing
-- **📚 Smart Text Chunking**: Adaptive segmentation that preserves context and definitions
-- **🧠 Advanced Embeddings**: High-quality vector representations using FlagEmbedding models
-- **⚡ Fast Vector Search**: Efficient similarity search with FAISS indexing
-- **🤖 Enhanced Answer Generation**: Context-aware responses using Google's Generative AI
-- **💾 Intelligent Caching**: Automatic document caching to prevent duplicate processing
-
-### Technical Features
-- **🔒 Security**: Bearer token authentication for API endpoints
-- **📊 Health Monitoring**: Comprehensive health check endpoints
-- **⏱️ Performance Tracking**: Detailed processing time metrics
-- **🔄 Auto-restart**: Development mode with hot reloading
-- **📝 API Documentation**: Interactive OpenAPI/Swagger documentation
-- **🌐 CORS Support**: Cross-origin resource sharing enabled
-
-## 🏗️ Architecture
-
-The system follows a clean, modular architecture:
-
+## File Structure
 ```
 app/
 ├── api/          # FastAPI routes and endpoints
-├── core/         # Configuration, security, and utilities
+├── core/         # config, security, directories
 ├── models/       # Pydantic request/response models
-├── services/     # Business logic and AI services
-└── utils/        # Helper functions and utilities
+├── services/     # document processing, embeddings, vector store, RAG
+└── utils/        # helpers
+
+documents/           # uploaded/processed documents
+vector_store/         # FAISS indexes and embeddings
+parsed_documents/     # optional saved parsed text
+clauses/              # extracted clauses and logs
 ```
 
-### Key Components
+## Installation (short)
+1. Clone and create venv:
+```bash
+git clone <repo-url>
+cd bajaj_hackrx
+python -m venv venv
+source venv/bin/activate
+```
+2. Install deps:
+```bash
+pip install -r requirements.txt
+```
+3. Configure `.env` (copy from `.env.example`) and add `GEMINI_API_KEY`.
+4. Run:
+```bash
+python run.py
+# or
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+```
 
-1. **RAG Coordinator**: Orchestrates the complete pipeline
-2. **Document Processor**: Handles PDF processing and text extraction
-3. **Text Chunker**: Intelligent document segmentation
+## Configuration Notes
+- Add `GEMINI_API_KEY` and `BEARER_TOKEN` to your `.env`.
+- `MAX_FILE_SIZE` and timeouts are configurable in `.env`.
+
+## Tech Stack
+- Python, FastAPI, Uvicorn, Pydantic
+- FlagEmbedding (BGE) for embeddings, FAISS for vector search
+- Google Gemini (Generative AI) for answer generation
+
+## Usage
+- API docs available at `/docs` when running locally.
+- Main endpoint: `POST /hackrx/run` (requires bearer token).
+
+## License
+MIT
 4. **Embedding Manager**: Vector embedding generation
 5. **Vector Store**: Efficient similarity search with FAISS
 6. **Answer Generator**: LLM-powered response generation
